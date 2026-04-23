@@ -1,5 +1,24 @@
 <!DOCTYPE html>
-<title>Hello from flask</title>
+<head>
+	<title>Website</title>
+	<link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
 <body>
-	hello world
+	<div class="center">
+		<div class="box">
+			<h1>Welcome to my website</h1>
+		</div>
+	</div>
+	<center><a href="/contacts">My contacts</a></center>	
+	<div class = "halfbox-container">
+		<div class = "halfbox">
+			<h1>test</h1>
+		</div>
+
+		<div class = "halfbox">
+			<h1>test2</h1>
+		</div>
+	</div>
+
+	<div class="center"><p>This website is still unfinished ^-^</p></div>
 </body>
